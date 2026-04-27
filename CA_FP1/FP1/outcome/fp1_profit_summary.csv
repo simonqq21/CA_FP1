@@ -1,0 +1,21 @@
+group,submitted_raw,submitted_ok,naming_error_raw,naming_ok,compare_status,function_ok,eligible_for_profit,eval_status,reason,student_hw_path,candidate_log_path,compare_report_path,student_bin_path,ref_argmax,student_argmax,argmax_match,max_abs_diff,mean_abs_diff,baseline_total_cycles,candidate_total_cycles,raw_perf_ratio,Performance_scale,system_power_multiplier,clock_scale_after_throttle,silicon_area_multiplier,sram_bw_cost_multiplier,noc_cost_multiplier,dram_cost_multiplier,power_delivery_cost_multiplier,total_hardware_cost_multiplier,extra_cost_ratio,grading_cost_penalty_ratio,cost_saving_gate,grading_cost_saving_bonus_ratio,grading_cost_adjustment_ratio,profit_score
+CA_FP1_G01,O,True,X,True,PASS,True,True,OK,N/A,FP1/submission_example/CA_FP1_G01/student_hw_G01.h,/workspace/FP1/outcome/CA_FP1_G01/sim.log,/workspace/FP1/outcome/CA_FP1_G01/compare_report.txt,/workspace/FP1/outcome/CA_FP1_G01/output_tensor.bin,6,6,True,2.5535129566e-15,2.5545905215e-16,146406.0,10097.0,14.499950480340694,6.379127717683346,7.75,0.43994134506405985,4.75,1.0,1.0,64.0,11.672450557441508,20.22586758361623,19.22586758361623,246.99114347705012,1.0,0.0,246.99114347705012,-10576.68868469892
+CA_FP1_G02,O,True,X,True,PASS,True,True,OK,N/A,FP1/submission_example/CA_FP1_G02/student_hw_G02.h,/workspace/FP1/outcome/CA_FP1_G02/sim.log,/workspace/FP1/outcome/CA_FP1_G02/compare_report.txt,/workspace/FP1/outcome/CA_FP1_G02/output_tensor.bin,6,6,True,2.5535129566e-15,2.5545905215e-16,146406.0,19522.0,7.499538981661715,4.552846327530934,4.069999999999999,0.6070834938872648,2.62,1.0,1.0,22.627416997969522,5.389063377136175,7.875213756062807,6.875213756062807,33.13089153913289,1.0,0.0,33.13089153913289,-1135.6054865078868
+CA_FP1_G03,O,True,X,True,PASS,True,True,OK,N/A,FP1/submission_example/CA_FP1_G03/student_hw_G03.h,/workspace/FP1/outcome/CA_FP1_G03/sim.log,/workspace/FP1/outcome/CA_FP1_G03/compare_report.txt,/workspace/FP1/outcome/CA_FP1_G03/output_tensor.bin,6,6,True,2.5535129566e-15,2.5545905215e-16,146406.0,37700.0,3.8834482758620688,3.2010605002858608,2.207692307692308,0.8242830270670393,1.5323076923076924,1.0,1.0,8.0,2.5865820137924156,3.2541411482227085,2.2541411482227085,4.091698407349962,1.0,0.0,4.091698407349962,35.979621697837814
+CA_FP1_G04,X,False,X,True,,False,False,SKIPPED,not submitted; function compare not PASS,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CA_FP1_G05,X,False,X,True,,False,False,SKIPPED,not submitted; function compare not PASS,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CA_FP1_G06,X,False,X,True,,False,False,SKIPPED,not submitted; function compare not PASS,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CA_FP1_G07,X,False,X,True,,False,False,SKIPPED,not submitted; function compare not PASS,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CA_FP1_G08,X,False,X,True,,False,False,SKIPPED,not submitted; function compare not PASS,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CA_FP1_G09,X,False,X,True,,False,False,SKIPPED,not submitted; function compare not PASS,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CA_FP1_G10,X,False,X,True,,False,False,SKIPPED,not submitted; function compare not PASS,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CA_FP1_G11,X,False,X,True,,False,False,SKIPPED,not submitted; function compare not PASS,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CA_FP1_G12,X,False,X,True,,False,False,SKIPPED,not submitted; function compare not PASS,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CA_FP1_G13,X,False,X,True,,False,False,SKIPPED,not submitted; function compare not PASS,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CA_FP1_G14,X,False,X,True,,False,False,SKIPPED,not submitted; function compare not PASS,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CA_FP1_G15,X,False,X,True,,False,False,SKIPPED,not submitted; function compare not PASS,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CA_FP1_G16,X,False,X,True,,False,False,SKIPPED,not submitted; function compare not PASS,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CA_FP1_G17,X,False,X,True,,False,False,SKIPPED,not submitted; function compare not PASS,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CA_FP1_G18,X,False,X,True,,False,False,SKIPPED,not submitted; function compare not PASS,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CA_FP1_G19,X,False,X,True,,False,False,SKIPPED,not submitted; function compare not PASS,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CA_FP1_G20,X,False,X,True,,False,False,SKIPPED,not submitted; function compare not PASS,,,,,,,,,,,,,,,,,,,,,,,,,,,

@@ -1,0 +1,26 @@
+=== MNIST Numeric Compare Report ===
+group           : CA_FP1_G01
+reference file  : /workspace/TA/pattern/reference_output.bin
+student file    : /workspace/FP1/outcome/CA_FP1_G01/output_tensor.bin
+ref argmax      : 6
+student argmax  : 6
+argmax match    : True
+atol            : 1e-08
+rtol            : 1e-08
+max abs diff    : 2.5535129566e-15
+mean abs diff   : 2.5545905215e-16
+allclose pass   : True
+final result    : PASS
+
+class | reference       | student         | abs diff        | pass
+------|-----------------|-----------------|-----------------|------
+    0 |    0.0000000000 |    0.0000000000 | 0.0000000000e+00 | True
+    1 |    0.0000000000 |    0.0000000000 | 2.6427427954e-19 | True
+    2 |    0.0000000000 |    0.0000000000 | 9.7607312281e-23 | True
+    3 |    0.0000000000 |    0.0000000000 | 0.0000000000e+00 | True
+    4 |    0.0000000000 |    0.0000000000 | 1.6263032587e-19 | True
+    5 |    0.0000000013 |    0.0000000013 | 2.5535129566e-15 | True
+    6 |    1.0000000000 |    1.0000000000 | 0.0000000000e+00 | True
+    7 |    0.0000000000 |    0.0000000000 | 4.1359030628e-23 | True
+    8 |    0.0000000000 |    0.0000000000 | 6.5052130349e-19 | True
+    9 |    0.0000000000 |    0.0000000000 | 0.0000000000e+00 | True

@@ -1,0 +1,353 @@
+{
+    "layers.0.": {
+        "net.0.bias": {
+            "0": {
+                "core_idx": 0,
+                "dram_address": "0x1880",
+                "length": 8,
+                "slice_offset": [
+                    0,
+                    0
+                ],
+                "slice_shape": [
+                    1,
+                    512
+                ],
+                "bin_file": "mlp_weights_G02.bin",
+                "bin_offset_bytes": 0,
+                "bin_size_bytes": 2048
+            },
+            "1": {
+                "core_idx": 1,
+                "dram_address": "0x1880",
+                "length": 8,
+                "slice_offset": [
+                    0,
+                    512
+                ],
+                "slice_shape": [
+                    1,
+                    512
+                ],
+                "bin_file": "mlp_weights_G02.bin",
+                "bin_offset_bytes": 2048,
+                "bin_size_bytes": 2048
+            },
+            "2": {
+                "core_idx": 2,
+                "dram_address": "0x1880",
+                "length": 8,
+                "slice_offset": [
+                    0,
+                    1024
+                ],
+                "slice_shape": [
+                    1,
+                    512
+                ],
+                "bin_file": "mlp_weights_G02.bin",
+                "bin_offset_bytes": 4096,
+                "bin_size_bytes": 2048
+            },
+            "3": {
+                "core_idx": 3,
+                "dram_address": "0x1880",
+                "length": 8,
+                "slice_offset": [
+                    0,
+                    1536
+                ],
+                "slice_shape": [
+                    1,
+                    512
+                ],
+                "bin_file": "mlp_weights_G02.bin",
+                "bin_offset_bytes": 6144,
+                "bin_size_bytes": 2048
+            }
+        },
+        "net.0.weight": {
+            "0": {
+                "core_idx": 0,
+                "dram_address": "0x0",
+                "length": 6272,
+                "slice_offset": [
+                    0,
+                    0
+                ],
+                "slice_shape": [
+                    784,
+                    512
+                ],
+                "bin_file": "mlp_weights_G02.bin",
+                "bin_offset_bytes": 8192,
+                "bin_size_bytes": 1605632
+            },
+            "1": {
+                "core_idx": 1,
+                "dram_address": "0x0",
+                "length": 6272,
+                "slice_offset": [
+                    0,
+                    512
+                ],
+                "slice_shape": [
+                    784,
+                    512
+                ],
+                "bin_file": "mlp_weights_G02.bin",
+                "bin_offset_bytes": 1613824,
+                "bin_size_bytes": 1605632
+            },
+            "2": {
+                "core_idx": 2,
+                "dram_address": "0x0",
+                "length": 6272,
+                "slice_offset": [
+                    0,
+                    1024
+                ],
+                "slice_shape": [
+                    784,
+                    512
+                ],
+                "bin_file": "mlp_weights_G02.bin",
+                "bin_offset_bytes": 3219456,
+                "bin_size_bytes": 1605632
+            },
+            "3": {
+                "core_idx": 3,
+                "dram_address": "0x0",
+                "length": 6272,
+                "slice_offset": [
+                    0,
+                    1536
+                ],
+                "slice_shape": [
+                    784,
+                    512
+                ],
+                "bin_file": "mlp_weights_G02.bin",
+                "bin_offset_bytes": 4825088,
+                "bin_size_bytes": 1605632
+            }
+        },
+        "net.2.bias": {
+            "0": {
+                "core_idx": 0,
+                "dram_address": "0x3888",
+                "length": 4,
+                "slice_offset": [
+                    0,
+                    0
+                ],
+                "slice_shape": [
+                    1,
+                    256
+                ],
+                "bin_file": "mlp_weights_G02.bin",
+                "bin_offset_bytes": 6430720,
+                "bin_size_bytes": 1024
+            },
+            "1": {
+                "core_idx": 1,
+                "dram_address": "0x3888",
+                "length": 4,
+                "slice_offset": [
+                    0,
+                    256
+                ],
+                "slice_shape": [
+                    1,
+                    256
+                ],
+                "bin_file": "mlp_weights_G02.bin",
+                "bin_offset_bytes": 6431744,
+                "bin_size_bytes": 1024
+            },
+            "2": {
+                "core_idx": 2,
+                "dram_address": "0x3888",
+                "length": 4,
+                "slice_offset": [
+                    0,
+                    512
+                ],
+                "slice_shape": [
+                    1,
+                    256
+                ],
+                "bin_file": "mlp_weights_G02.bin",
+                "bin_offset_bytes": 6432768,
+                "bin_size_bytes": 1024
+            },
+            "3": {
+                "core_idx": 3,
+                "dram_address": "0x3888",
+                "length": 4,
+                "slice_offset": [
+                    0,
+                    768
+                ],
+                "slice_shape": [
+                    1,
+                    256
+                ],
+                "bin_file": "mlp_weights_G02.bin",
+                "bin_offset_bytes": 6433792,
+                "bin_size_bytes": 1024
+            }
+        },
+        "net.2.weight": {
+            "0": {
+                "core_idx": 0,
+                "dram_address": "0x1888",
+                "length": 8192,
+                "slice_offset": [
+                    0,
+                    0
+                ],
+                "slice_shape": [
+                    512,
+                    1024
+                ],
+                "bin_file": "mlp_weights_G02.bin",
+                "bin_offset_bytes": 6434816,
+                "bin_size_bytes": 2097152
+            },
+            "1": {
+                "core_idx": 1,
+                "dram_address": "0x1888",
+                "length": 8192,
+                "slice_offset": [
+                    512,
+                    0
+                ],
+                "slice_shape": [
+                    512,
+                    1024
+                ],
+                "bin_file": "mlp_weights_G02.bin",
+                "bin_offset_bytes": 8531968,
+                "bin_size_bytes": 2097152
+            },
+            "2": {
+                "core_idx": 2,
+                "dram_address": "0x1888",
+                "length": 8192,
+                "slice_offset": [
+                    1024,
+                    0
+                ],
+                "slice_shape": [
+                    512,
+                    1024
+                ],
+                "bin_file": "mlp_weights_G02.bin",
+                "bin_offset_bytes": 10629120,
+                "bin_size_bytes": 2097152
+            },
+            "3": {
+                "core_idx": 3,
+                "dram_address": "0x1888",
+                "length": 8192,
+                "slice_offset": [
+                    1536,
+                    0
+                ],
+                "slice_shape": [
+                    512,
+                    1024
+                ],
+                "bin_file": "mlp_weights_G02.bin",
+                "bin_offset_bytes": 12726272,
+                "bin_size_bytes": 2097152
+            }
+        },
+        "net.4.bias": {
+            "0": {
+                "core_idx": 0,
+                "dram_address": "0x38b4",
+                "length": 0,
+                "slice_offset": [
+                    0,
+                    0
+                ],
+                "slice_shape": [
+                    1,
+                    10
+                ],
+                "bin_file": "mlp_weights_G02.bin",
+                "bin_offset_bytes": 14823424,
+                "bin_size_bytes": 40
+            }
+        },
+        "net.4.weight": {
+            "0": {
+                "core_idx": 0,
+                "dram_address": "0x388c",
+                "length": 40,
+                "slice_offset": [
+                    0,
+                    0
+                ],
+                "slice_shape": [
+                    256,
+                    10
+                ],
+                "bin_file": "mlp_weights_G02.bin",
+                "bin_offset_bytes": 14823464,
+                "bin_size_bytes": 10240
+            },
+            "1": {
+                "core_idx": 1,
+                "dram_address": "0x388c",
+                "length": 40,
+                "slice_offset": [
+                    256,
+                    0
+                ],
+                "slice_shape": [
+                    256,
+                    10
+                ],
+                "bin_file": "mlp_weights_G02.bin",
+                "bin_offset_bytes": 14833704,
+                "bin_size_bytes": 10240
+            },
+            "2": {
+                "core_idx": 2,
+                "dram_address": "0x388c",
+                "length": 40,
+                "slice_offset": [
+                    512,
+                    0
+                ],
+                "slice_shape": [
+                    256,
+                    10
+                ],
+                "bin_file": "mlp_weights_G02.bin",
+                "bin_offset_bytes": 14843944,
+                "bin_size_bytes": 10240
+            },
+            "3": {
+                "core_idx": 3,
+                "dram_address": "0x388c",
+                "length": 40,
+                "slice_offset": [
+                    768,
+                    0
+                ],
+                "slice_shape": [
+                    256,
+                    10
+                ],
+                "bin_file": "mlp_weights_G02.bin",
+                "bin_offset_bytes": 14854184,
+                "bin_size_bytes": 10240
+            }
+        }
+    },
+    "model_name": "mlp"
+}

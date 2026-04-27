@@ -1,0 +1,4 @@
+group,status,ref_argmax,student_argmax,argmax_match,max_abs_diff,mean_abs_diff,report_path,student_bin_path
+CA_FP1_G01,PASS,6,6,True,2.5535129566e-15,2.5545905215e-16,/workspace/FP1/outcome/CA_FP1_G01/compare_report.txt,/workspace/FP1/outcome/CA_FP1_G01/output_tensor.bin
+CA_FP1_G02,PASS,6,6,True,2.5535129566e-15,2.5545905215e-16,/workspace/FP1/outcome/CA_FP1_G02/compare_report.txt,/workspace/FP1/outcome/CA_FP1_G02/output_tensor.bin
+CA_FP1_G03,PASS,6,6,True,2.5535129566e-15,2.5545905215e-16,/workspace/FP1/outcome/CA_FP1_G03/compare_report.txt,/workspace/FP1/outcome/CA_FP1_G03/output_tensor.bin

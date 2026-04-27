@@ -1,0 +1,14 @@
+Naming check
+docker compose run --rm --entrypoint bash sim -lc "python3 ./TA/01_check_fp1_naming.py 20"
+
+Compile + execution
+docker compose run --rm --entrypoint bash sim -lc "sed -i 's/\r$//' ./TA/04_Compile_Execution.sh && bash ./TA/04_Compile_Execution.sh"
+
+Compare all groups
+docker compose run --rm --entrypoint bash sim -lc "python3 ./TA/05_compare_all_groups.py"
+
+Profit batch
+docker compose run --rm --entrypoint bash sim -lc "python3 ./TA/06_profit_batch.py --submission-root ./FP1/submission_example"
+
+Clean
+docker compose run --rm --entrypoint bash sim -lc "sed -i 's/\r$//' ./TA/09_clean.sh && bash ./TA/09_clean.sh"

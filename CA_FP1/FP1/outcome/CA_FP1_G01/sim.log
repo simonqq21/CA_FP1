@@ -1,0 +1,600 @@
+
+        SystemC 2.3.4-Accellera --- Apr 20 2026 09:26:48
+        Copyright (c) 1996-2022 by all Contributors,
+        ALL RIGHTS RESERVED
+
+Info: Simulator.Tcore_0: [STATE] init new state bin: /workspace/SystemC/DRAM_json/Tcore0_state.bin (bytes=79876)
+
+Info: Simulator.Tcore_1: [STATE] init new state bin: /workspace/SystemC/DRAM_json/Tcore1_state.bin (bytes=79876)
+
+Info: Simulator.Tcore_2: [STATE] init new state bin: /workspace/SystemC/DRAM_json/Tcore2_state.bin (bytes=79876)
+
+Info: Simulator.Tcore_3: [STATE] init new state bin: /workspace/SystemC/DRAM_json/Tcore3_state.bin (bytes=79876)
+
+Info: (I703) tracing timescale unit set: 100 ps (/workspace/outcome/vcd/simulator_wave.vcd)
+Info: main: VCD: ON (/workspace/outcome/vcd/simulator_wave.vcd)
+
+Info: Simulator.Tcore_3.Core_Controller: 0 s [controller] Router RECEIVE (may overlap with A/V/DMA)
+
+Info: Simulator.Tcore_2.Core_Controller: 0 s [controller] Router RECEIVE (may overlap with A/V/DMA)
+
+Info: Simulator.Tcore_1.Core_Controller: 0 s [controller] Router RECEIVE (may overlap with A/V/DMA)
+
+Info: Simulator.Tcore_0.Core_Controller: 0 s [controller] DMA start (ch=0) src_sel=25 dst_sel=0 src_offset=1 dst_offset=0 length=784
+
+Info: Simulator.Tcore_0.dma0: DMA Case: EXT_BIN->BUF which=IN mode=2 token_pos(1b)=1 byte_off=0 dst_buf=0 dst_offset=0 N=784 path=/workspace/SystemC/DRAM_json/input_tensor.bin | t=1 ns
+
+Info: Simulator.Tcore_0: [DMA0 COMMIT] dst_buf=0 off=0 len=784 | t=19 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 21 ns [controller] DMA start (ch=0) src_sel=0 dst_sel=24 src_offset=0 dst_offset=0 length=784
+
+Info: Simulator.Tcore_0.dma0: DMA Case: BUF->EXT_BIN which=COMPILER mode=2 token_pos(1b)=-1 byte_off=0 src_buf=0 src_offset=0 N=784 path=/workspace/SystemC/DRAM_json/Compiler.bin | t=22 ns
+
+Info: Simulator.Tcore_0: [DMA0 COMMIT] dst_buf=24 off=0 len=784 | t=40 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 42 ns [controller] DMA start (ch=1) src_sel=24 dst_sel=7 src_offset=0 dst_offset=0 length=784
+
+Info: Simulator.Tcore_0.dma1: DMA Case: EXT_BIN->BUF which=COMPILER mode=2 token_pos(1b)=-1 byte_off=0 dst_buf=7 dst_offset=0 N=784 path=/workspace/SystemC/DRAM_json/Compiler.bin | t=43 ns
+
+Info: Simulator.Tcore_0: [DMA1 COMMIT] dst_buf=7 off=0 len=784 | t=61 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 63 ns [controller] DMA start (ch=0) src_sel=7 dst_sel=0 src_offset=0 dst_offset=0 length=784
+
+Info: Simulator.Tcore_0.dma0: DMA Case: BUF->BUF src_buf=7 dst_buf=0 src_offset=0 dst_offset=0 N(L)=784 | t=64 ns
+
+Info: Simulator.Tcore_0: [DMA0 COMMIT] dst_buf=0 off=0 len=784 | t=82 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 84 ns [controller] Router MCAST SEND src_buf=7 src_offset=0 len=784 fanout=3 ->(1,0) dst_buf=0 dst_offset=0 ->(0,1) dst_buf=0 dst_offset=0 ->(1,1) dst_buf=0 dst_offset=0
+
+Info: Simulator.Tcore_0.Core_Controller: 88 ns [controller] ARRAY IS [w=net.0.weight] [0] [0] [784] [512] token_pos=1 (odd) row=784 col=512
+
+Info: Simulator.Tcore_0.Array: 89 ns [Array] IS key=ArrayKey{w="net.0.weight", layer=0, slice=0, head=0} start, latency=3925 (K=784, N=512)
+
+Info: Simulator.Tcore_1.Core_Controller: 103 ns [controller] Router RECV lock buf=0
+
+Info: Simulator.Tcore_2.Core_Controller: 103 ns [controller] Router RECV lock buf=0
+
+Info: Simulator.Tcore_3.Core_Controller: 106 ns [controller] Router RECV lock buf=0
+
+Info: Simulator.Tcore_1: [Router RECV COMMIT] dst_buf=0 (full commit) | t=118 ns
+
+Info: Simulator.Tcore_2: [Router RECV COMMIT] dst_buf=0 (full commit) | t=118 ns
+
+Info: Simulator.Tcore_1.Core_Controller: 119 ns [controller] Router RECV unlock buf=0
+
+Info: Simulator.Tcore_2.Core_Controller: 119 ns [controller] Router RECV unlock buf=0
+
+Info: Simulator.Tcore_1.Core_Controller: 119 ns [controller] ARRAY IS [w=net.0.weight] [0] [1] [784] [512] token_pos=1 (odd) row=784 col=512
+
+Info: Simulator.Tcore_2.Core_Controller: 119 ns [controller] ARRAY IS [w=net.0.weight] [0] [2] [784] [512] token_pos=1 (odd) row=784 col=512
+
+Info: Simulator.Tcore_1.Array: 120 ns [Array] IS key=ArrayKey{w="net.0.weight", layer=0, slice=1, head=0} start, latency=3925 (K=784, N=512)
+
+Info: Simulator.Tcore_2.Array: 120 ns [Array] IS key=ArrayKey{w="net.0.weight", layer=0, slice=2, head=0} start, latency=3925 (K=784, N=512)
+
+Info: Simulator.Tcore_3: [Router RECV COMMIT] dst_buf=0 (full commit) | t=121 ns
+
+Info: Simulator.Tcore_3.Core_Controller: 122 ns [controller] Router RECV unlock buf=0
+
+Info: Simulator.Tcore_3.Core_Controller: 122 ns [controller] ARRAY IS [w=net.0.weight] [0] [3] [784] [512] token_pos=1 (odd) row=784 col=512
+
+Info: Simulator.Tcore_3.Array: 123 ns [Array] IS key=ArrayKey{w="net.0.weight", layer=0, slice=3, head=0} start, latency=3925 (K=784, N=512)
+
+Info: Simulator.Tcore_0.Core_Controller: 4016 ns [controller] DMA start (ch=0) src_sel=1 dst_sel=2 src_offset=0 dst_offset=0 length=512
+
+Info: Simulator.Tcore_0.dma0: DMA Case: BUF->BUF src_buf=1 dst_buf=2 src_offset=0 dst_offset=0 N(L)=512 | t=4017 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 4020 ns [controller] DMA start (ch=1) src_sel=31 dst_sel=3 src_offset=-465510339 dst_offset=0 length=512
+
+Info: Simulator.Tcore_0.dma1: DMA Case: MODEL->BUF weight="net.0.bias" layer(key)=0 layer(port)=0 hash(core)=0xe440e03d hash(calc)=0xe440e03d dst_buf=3 dst_offset=0 N(L)=512 | t=4021 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 4021 ns [controller] MODEL READ weight="net.0.bias" hash=0xe440e03d layer=0 -> buf=3 buf_offset=0 slice=0 len=512
+
+Info: Simulator.Tcore_0: [DMA0 COMMIT] dst_buf=2 off=0 len=512 | t=4030 ns
+
+Info: Simulator.Tcore_0: [DMA1 COMMIT] dst_buf=3 off=0 len=512 | t=4034 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 4036 ns [controller] VECTOR mode=ADD(4) dim=512 dim_eff=512 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_1.Core_Controller: 4046 ns [controller] DMA start (ch=0) src_sel=1 dst_sel=2 src_offset=0 dst_offset=0 length=512
+
+Info: Simulator.Tcore_2.Core_Controller: 4047 ns [controller] DMA start (ch=0) src_sel=1 dst_sel=2 src_offset=0 dst_offset=0 length=512
+
+Info: Simulator.Tcore_1.dma0: DMA Case: BUF->BUF src_buf=1 dst_buf=2 src_offset=0 dst_offset=0 N(L)=512 | t=4047 ns
+
+Info: Simulator.Tcore_2.dma0: DMA Case: BUF->BUF src_buf=1 dst_buf=2 src_offset=0 dst_offset=0 N(L)=512 | t=4048 ns
+
+Info: Simulator.Tcore_3.Core_Controller: 4049 ns [controller] DMA start (ch=0) src_sel=1 dst_sel=2 src_offset=0 dst_offset=0 length=512
+
+Info: Simulator.Tcore_1.Core_Controller: 4050 ns [controller] DMA start (ch=1) src_sel=31 dst_sel=3 src_offset=-465510339 dst_offset=0 length=512
+
+Info: Simulator.Tcore_3.dma0: DMA Case: BUF->BUF src_buf=1 dst_buf=2 src_offset=0 dst_offset=0 N(L)=512 | t=4050 ns
+
+Info: Simulator.Tcore_2.Core_Controller: 4051 ns [controller] DMA start (ch=1) src_sel=31 dst_sel=3 src_offset=-465510339 dst_offset=0 length=512
+
+Info: Simulator.Tcore_1.dma1: DMA Case: MODEL->BUF weight="net.0.bias" layer(key)=0 layer(port)=0 hash(core)=0xe440e03d hash(calc)=0xe440e03d dst_buf=3 dst_offset=0 N(L)=512 | t=4051 ns
+
+Info: Simulator.Tcore_1.Core_Controller: 4051 ns [controller] MODEL READ weight="net.0.bias" hash=0xe440e03d layer=0 -> buf=3 buf_offset=0 slice=1 len=512
+
+Info: Simulator.Tcore_2.dma1: DMA Case: MODEL->BUF weight="net.0.bias" layer(key)=0 layer(port)=0 hash(core)=0xe440e03d hash(calc)=0xe440e03d dst_buf=3 dst_offset=0 N(L)=512 | t=4052 ns
+
+Info: Simulator.Tcore_2.Core_Controller: 4052 ns [controller] MODEL READ weight="net.0.bias" hash=0xe440e03d layer=0 -> buf=3 buf_offset=0 slice=2 len=512
+
+Info: Simulator.Tcore_3.Core_Controller: 4053 ns [controller] DMA start (ch=1) src_sel=31 dst_sel=3 src_offset=-465510339 dst_offset=0 length=512
+
+Info: Simulator.Tcore_3.dma1: DMA Case: MODEL->BUF weight="net.0.bias" layer(key)=0 layer(port)=0 hash(core)=0xe440e03d hash(calc)=0xe440e03d dst_buf=3 dst_offset=0 N(L)=512 | t=4054 ns
+
+Info: Simulator.Tcore_3.Core_Controller: 4054 ns [controller] MODEL READ weight="net.0.bias" hash=0xe440e03d layer=0 -> buf=3 buf_offset=0 slice=3 len=512
+
+Info: Simulator.Tcore_1: [DMA0 COMMIT] dst_buf=2 off=0 len=512 | t=4060 ns
+
+Info: Simulator.Tcore_2: [DMA0 COMMIT] dst_buf=2 off=0 len=512 | t=4061 ns
+
+Info: Simulator.Tcore_3: [DMA0 COMMIT] dst_buf=2 off=0 len=512 | t=4063 ns
+
+Info: Simulator.Tcore_1: [DMA1 COMMIT] dst_buf=3 off=0 len=512 | t=4064 ns
+
+Info: Simulator.Tcore_2: [DMA1 COMMIT] dst_buf=3 off=0 len=512 | t=4065 ns
+
+Info: Simulator.Tcore_1.Core_Controller: 4066 ns [controller] VECTOR mode=ADD(4) dim=512 dim_eff=512 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_2.Core_Controller: 4067 ns [controller] VECTOR mode=ADD(4) dim=512 dim_eff=512 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_3: [DMA1 COMMIT] dst_buf=3 off=0 len=512 | t=4067 ns
+
+Info: Simulator.Tcore_3.Core_Controller: 4069 ns [controller] VECTOR mode=ADD(4) dim=512 dim_eff=512 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_0.Core_Controller: 4086 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=2 src_offset=0 dst_offset=0 length=512
+
+Info: Simulator.Tcore_0.dma0: DMA Case: BUF->BUF src_buf=4 dst_buf=2 src_offset=0 dst_offset=0 N(L)=512 | t=4087 ns
+
+Info: Simulator.Tcore_0: [DMA0 COMMIT] dst_buf=2 off=0 len=512 | t=4100 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 4102 ns [controller] VECTOR mode=SiLU(3) dim=512 dim_eff=512 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_1.Core_Controller: 4115 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=2 src_offset=0 dst_offset=0 length=512
+
+Info: Simulator.Tcore_1.dma0: DMA Case: BUF->BUF src_buf=4 dst_buf=2 src_offset=0 dst_offset=0 N(L)=512 | t=4116 ns
+
+Info: Simulator.Tcore_2.Core_Controller: 4116 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=2 src_offset=0 dst_offset=0 length=512
+
+Info: Simulator.Tcore_2.dma0: DMA Case: BUF->BUF src_buf=4 dst_buf=2 src_offset=0 dst_offset=0 N(L)=512 | t=4117 ns
+
+Info: Simulator.Tcore_3.Core_Controller: 4119 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=2 src_offset=0 dst_offset=0 length=512
+
+Info: Simulator.Tcore_3.dma0: DMA Case: BUF->BUF src_buf=4 dst_buf=2 src_offset=0 dst_offset=0 N(L)=512 | t=4120 ns
+
+Info: Simulator.Tcore_1: [DMA0 COMMIT] dst_buf=2 off=0 len=512 | t=4129 ns
+
+Info: Simulator.Tcore_2: [DMA0 COMMIT] dst_buf=2 off=0 len=512 | t=4130 ns
+
+Info: Simulator.Tcore_1.Core_Controller: 4131 ns [controller] VECTOR mode=SiLU(3) dim=512 dim_eff=512 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_2.Core_Controller: 4132 ns [controller] VECTOR mode=SiLU(3) dim=512 dim_eff=512 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_3: [DMA0 COMMIT] dst_buf=2 off=0 len=512 | t=4133 ns
+
+Info: Simulator.Tcore_3.Core_Controller: 4135 ns [controller] VECTOR mode=SiLU(3) dim=512 dim_eff=512 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_0.Core_Controller: 4187 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=0 src_offset=0 dst_offset=0 length=512
+
+Info: Simulator.Tcore_0.dma0: DMA Case: BUF->BUF src_buf=4 dst_buf=0 src_offset=0 dst_offset=0 N(L)=512 | t=4188 ns
+
+Info: Simulator.Tcore_0: [DMA0 COMMIT] dst_buf=0 off=0 len=512 | t=4201 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 4203 ns [controller] ARRAY IS [w=net.2.weight] [0] [0] [512] [1024] token_pos=1 (odd) row=512 col=1024
+
+Info: Simulator.Tcore_0.Array: 4204 ns [Array] IS key=ArrayKey{w="net.2.weight", layer=0, slice=0, head=0} start, latency=5125 (K=512, N=1024)
+
+Info: Simulator.Tcore_1.Core_Controller: 4216 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=0 src_offset=0 dst_offset=0 length=512
+
+Info: Simulator.Tcore_1.dma0: DMA Case: BUF->BUF src_buf=4 dst_buf=0 src_offset=0 dst_offset=0 N(L)=512 | t=4217 ns
+
+Info: Simulator.Tcore_2.Core_Controller: 4218 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=0 src_offset=0 dst_offset=0 length=512
+
+Info: Simulator.Tcore_2.dma0: DMA Case: BUF->BUF src_buf=4 dst_buf=0 src_offset=0 dst_offset=0 N(L)=512 | t=4219 ns
+
+Info: Simulator.Tcore_3.Core_Controller: 4220 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=0 src_offset=0 dst_offset=0 length=512
+
+Info: Simulator.Tcore_3.dma0: DMA Case: BUF->BUF src_buf=4 dst_buf=0 src_offset=0 dst_offset=0 N(L)=512 | t=4221 ns
+
+Info: Simulator.Tcore_1: [DMA0 COMMIT] dst_buf=0 off=0 len=512 | t=4230 ns
+
+Info: Simulator.Tcore_1.Core_Controller: 4232 ns [controller] ARRAY IS [w=net.2.weight] [0] [1] [512] [1024] token_pos=1 (odd) row=512 col=1024
+
+Info: Simulator.Tcore_2: [DMA0 COMMIT] dst_buf=0 off=0 len=512 | t=4232 ns
+
+Info: Simulator.Tcore_1.Array: 4233 ns [Array] IS key=ArrayKey{w="net.2.weight", layer=0, slice=1, head=0} start, latency=5125 (K=512, N=1024)
+
+Info: Simulator.Tcore_2.Core_Controller: 4234 ns [controller] ARRAY IS [w=net.2.weight] [0] [2] [512] [1024] token_pos=1 (odd) row=512 col=1024
+
+Info: Simulator.Tcore_3: [DMA0 COMMIT] dst_buf=0 off=0 len=512 | t=4234 ns
+
+Info: Simulator.Tcore_2.Array: 4235 ns [Array] IS key=ArrayKey{w="net.2.weight", layer=0, slice=2, head=0} start, latency=5125 (K=512, N=1024)
+
+Info: Simulator.Tcore_3.Core_Controller: 4236 ns [controller] ARRAY IS [w=net.2.weight] [0] [3] [512] [1024] token_pos=1 (odd) row=512 col=1024
+
+Info: Simulator.Tcore_3.Array: 4237 ns [Array] IS key=ArrayKey{w="net.2.weight", layer=0, slice=3, head=0} start, latency=5125 (K=512, N=1024)
+
+Info: Simulator.Tcore_0.Core_Controller: 9331 ns [controller] DMA start (ch=0) src_sel=1 dst_sel=2 src_offset=0 dst_offset=0 length=1024
+
+Info: Simulator.Tcore_0.dma0: DMA Case: BUF->BUF src_buf=1 dst_buf=2 src_offset=0 dst_offset=0 N(L)=1024 | t=9332 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 9335 ns [controller] Router RECEIVE (may overlap with A/V/DMA)
+
+Info: Simulator.Tcore_0: [DMA0 COMMIT] dst_buf=2 off=0 len=1024 | t=9353 ns
+
+Info: Simulator.Tcore_1.Core_Controller: 9359 ns [controller] Router MCAST SEND src_buf=1 src_offset=0 len=1024 fanout=1 ->(0,0) dst_buf=3 dst_offset=0
+
+Info: Simulator.Tcore_2.Core_Controller: 9361 ns [controller] DMA start (ch=0) src_sel=1 dst_sel=2 src_offset=0 dst_offset=0 length=1024
+
+Info: Simulator.Tcore_2.dma0: DMA Case: BUF->BUF src_buf=1 dst_buf=2 src_offset=0 dst_offset=0 N(L)=1024 | t=9362 ns
+
+Info: Simulator.Tcore_1.Core_Controller: 9363 ns [controller] Router RECEIVE (may overlap with A/V/DMA)
+
+Info: Simulator.Tcore_3.Core_Controller: 9363 ns [controller] Router MCAST SEND src_buf=1 src_offset=0 len=1024 fanout=1 ->(0,1) dst_buf=3 dst_offset=0
+
+Info: Simulator.Tcore_2.Core_Controller: 9365 ns [controller] Router RECEIVE (may overlap with A/V/DMA)
+
+Info: Simulator.Tcore_3.Core_Controller: 9367 ns [controller] Router RECEIVE (may overlap with A/V/DMA)
+
+Info: Simulator.Tcore_0.Core_Controller: 9381 ns [controller] Router RECV lock buf=3
+
+Info: Simulator.Tcore_2: [DMA0 COMMIT] dst_buf=2 off=0 len=1024 | t=9383 ns
+
+Info: Simulator.Tcore_2.Core_Controller: 9385 ns [controller] Router RECV lock buf=3
+
+Info: Simulator.Tcore_0: [Router RECV COMMIT] dst_buf=3 (full commit) | t=9399 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 9400 ns [controller] Router RECV unlock buf=3
+
+Info: Simulator.Tcore_0.Core_Controller: 9401 ns [controller] VECTOR mode=ADD(4) dim=1024 dim_eff=1024 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_2: [Router RECV COMMIT] dst_buf=3 (full commit) | t=9403 ns
+
+Info: Simulator.Tcore_2.Core_Controller: 9404 ns [controller] Router RECV unlock buf=3
+
+Info: Simulator.Tcore_2.Core_Controller: 9405 ns [controller] VECTOR mode=ADD(4) dim=1024 dim_eff=1024 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_0.Core_Controller: 9494 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=2 src_offset=0 dst_offset=0 length=1024
+
+Info: Simulator.Tcore_0.dma0: DMA Case: BUF->BUF src_buf=4 dst_buf=2 src_offset=0 dst_offset=0 N(L)=1024 | t=9495 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 9498 ns [controller] Router RECEIVE (may overlap with A/V/DMA)
+
+Info: Simulator.Tcore_2.Core_Controller: 9498 ns [controller] Router MCAST SEND src_buf=4 src_offset=0 len=1024 fanout=1 ->(0,0) dst_buf=3 dst_offset=0
+
+Info: Simulator.Tcore_2.Core_Controller: 9502 ns [controller] Router RECEIVE (may overlap with A/V/DMA)
+
+Info: Simulator.Tcore_0: [DMA0 COMMIT] dst_buf=2 off=0 len=1024 | t=9516 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 9520 ns [controller] Router RECV lock buf=3
+
+Info: Simulator.Tcore_0: [Router RECV COMMIT] dst_buf=3 (full commit) | t=9538 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 9539 ns [controller] Router RECV unlock buf=3
+
+Info: Simulator.Tcore_0.Core_Controller: 9540 ns [controller] VECTOR mode=ADD(4) dim=1024 dim_eff=1024 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_0.Core_Controller: 9633 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=7 src_offset=0 dst_offset=0 length=1024
+
+Info: Simulator.Tcore_0.dma0: DMA Case: BUF->BUF src_buf=4 dst_buf=7 src_offset=0 dst_offset=0 N(L)=1024 | t=9634 ns
+
+Info: Simulator.Tcore_0: [DMA0 COMMIT] dst_buf=7 off=0 len=1024 | t=9655 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 9656 ns [controller] DMA start (ch=1) src_sel=7 dst_sel=2 src_offset=0 dst_offset=0 length=256
+
+Info: Simulator.Tcore_0.dma1: DMA Case: BUF->BUF src_buf=7 dst_buf=2 src_offset=0 dst_offset=0 N(L)=256 | t=9657 ns
+
+Info: Simulator.Tcore_0: [DMA1 COMMIT] dst_buf=2 off=0 len=256 | t=9666 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 9667 ns [controller] Router MCAST SEND src_buf=7 src_offset=256 len=256 fanout=1 ->(1,0) dst_buf=2 dst_offset=0
+
+Info: Simulator.Tcore_0.Core_Controller: 9675 ns [controller] Router MCAST SEND src_buf=7 src_offset=512 len=256 fanout=1 ->(0,1) dst_buf=2 dst_offset=0
+
+Info: Simulator.Tcore_1.Core_Controller: 9677 ns [controller] Router RECV lock buf=2
+
+Info: Simulator.Tcore_1.Core_Controller: 9681 ns [controller] DMA start (ch=0) src_sel=31 dst_sel=3 src_offset=48032927 dst_offset=0 length=256
+
+Info: Simulator.Tcore_1.dma0: DMA Case: MODEL->BUF weight="net.2.bias" layer(key)=0 layer(port)=0 hash(core)=0x2dcec9f hash(calc)=0x2dcec9f dst_buf=3 dst_offset=0 N(L)=256 | t=9682 ns
+
+Info: Simulator.Tcore_1.Core_Controller: 9682 ns [controller] MODEL READ weight="net.2.bias" hash=0x2dcec9f layer=0 -> buf=3 buf_offset=0 slice=1 len=256
+
+Info: Simulator.Tcore_0.Core_Controller: 9683 ns [controller] Router MCAST SEND src_buf=7 src_offset=768 len=256 fanout=1 ->(1,1) dst_buf=2 dst_offset=0
+
+Info: Simulator.Tcore_1: [Router RECV COMMIT] dst_buf=2 (full commit) | t=9683 ns
+
+Info: Simulator.Tcore_1.Core_Controller: 9684 ns [controller] Router RECV unlock buf=2
+
+Info: Simulator.Tcore_2.Core_Controller: 9685 ns [controller] Router RECV lock buf=2
+
+Info: Simulator.Tcore_0.Core_Controller: 9687 ns [controller] DMA start (ch=0) src_sel=31 dst_sel=3 src_offset=48032927 dst_offset=0 length=256
+
+Info: Simulator.Tcore_0.dma0: DMA Case: MODEL->BUF weight="net.2.bias" layer(key)=0 layer(port)=0 hash(core)=0x2dcec9f hash(calc)=0x2dcec9f dst_buf=3 dst_offset=0 N(L)=256 | t=9688 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 9688 ns [controller] MODEL READ weight="net.2.bias" hash=0x2dcec9f layer=0 -> buf=3 buf_offset=0 slice=0 len=256
+
+Info: Simulator.Tcore_2.Core_Controller: 9689 ns [controller] DMA start (ch=0) src_sel=31 dst_sel=3 src_offset=48032927 dst_offset=0 length=256
+
+Info: Simulator.Tcore_2.dma0: DMA Case: MODEL->BUF weight="net.2.bias" layer(key)=0 layer(port)=0 hash(core)=0x2dcec9f hash(calc)=0x2dcec9f dst_buf=3 dst_offset=0 N(L)=256 | t=9690 ns
+
+Info: Simulator.Tcore_2.Core_Controller: 9690 ns [controller] MODEL READ weight="net.2.bias" hash=0x2dcec9f layer=0 -> buf=3 buf_offset=0 slice=2 len=256
+
+Info: Simulator.Tcore_2: [Router RECV COMMIT] dst_buf=2 (full commit) | t=9691 ns
+
+Info: Simulator.Tcore_1: [DMA0 COMMIT] dst_buf=3 off=0 len=256 | t=9691 ns
+
+Info: Simulator.Tcore_2.Core_Controller: 9692 ns [controller] Router RECV unlock buf=2
+
+Info: Simulator.Tcore_1.Core_Controller: 9693 ns [controller] VECTOR mode=ADD(4) dim=256 dim_eff=256 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_0: [DMA0 COMMIT] dst_buf=3 off=0 len=256 | t=9697 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 9699 ns [controller] VECTOR mode=ADD(4) dim=256 dim_eff=256 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_2: [DMA0 COMMIT] dst_buf=3 off=0 len=256 | t=9699 ns
+
+Info: Simulator.Tcore_2.Core_Controller: 9701 ns [controller] VECTOR mode=ADD(4) dim=256 dim_eff=256 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_3.Core_Controller: 9715 ns [controller] Router RECV lock buf=2
+
+Info: Simulator.Tcore_3.Core_Controller: 9719 ns [controller] DMA start (ch=0) src_sel=31 dst_sel=3 src_offset=48032927 dst_offset=0 length=256
+
+Info: Simulator.Tcore_3.dma0: DMA Case: MODEL->BUF weight="net.2.bias" layer(key)=0 layer(port)=0 hash(core)=0x2dcec9f hash(calc)=0x2dcec9f dst_buf=3 dst_offset=0 N(L)=256 | t=9720 ns
+
+Info: Simulator.Tcore_1.Core_Controller: 9720 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=2 src_offset=0 dst_offset=0 length=256
+
+Info: Simulator.Tcore_3.Core_Controller: 9720 ns [controller] MODEL READ weight="net.2.bias" hash=0x2dcec9f layer=0 -> buf=3 buf_offset=0 slice=3 len=256
+
+Info: Simulator.Tcore_1.dma0: DMA Case: BUF->BUF src_buf=4 dst_buf=2 src_offset=0 dst_offset=0 N(L)=256 | t=9721 ns
+
+Info: Simulator.Tcore_3: [Router RECV COMMIT] dst_buf=2 (full commit) | t=9721 ns
+
+Info: Simulator.Tcore_3.Core_Controller: 9722 ns [controller] Router RECV unlock buf=2
+
+Info: Simulator.Tcore_0.Core_Controller: 9726 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=2 src_offset=0 dst_offset=0 length=256
+
+Info: Simulator.Tcore_0.dma0: DMA Case: BUF->BUF src_buf=4 dst_buf=2 src_offset=0 dst_offset=0 N(L)=256 | t=9727 ns
+
+Info: Simulator.Tcore_2.Core_Controller: 9728 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=2 src_offset=0 dst_offset=0 length=256
+
+Info: Simulator.Tcore_2.dma0: DMA Case: BUF->BUF src_buf=4 dst_buf=2 src_offset=0 dst_offset=0 N(L)=256 | t=9729 ns
+
+Info: Simulator.Tcore_3: [DMA0 COMMIT] dst_buf=3 off=0 len=256 | t=9729 ns
+
+Info: Simulator.Tcore_3.Core_Controller: 9730 ns [controller] VECTOR mode=ADD(4) dim=256 dim_eff=256 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_1: [DMA0 COMMIT] dst_buf=2 off=0 len=256 | t=9730 ns
+
+Info: Simulator.Tcore_1.Core_Controller: 9732 ns [controller] VECTOR mode=SiLU(3) dim=256 dim_eff=256 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_0: [DMA0 COMMIT] dst_buf=2 off=0 len=256 | t=9736 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 9738 ns [controller] VECTOR mode=SiLU(3) dim=256 dim_eff=256 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_2: [DMA0 COMMIT] dst_buf=2 off=0 len=256 | t=9738 ns
+
+Info: Simulator.Tcore_2.Core_Controller: 9740 ns [controller] VECTOR mode=SiLU(3) dim=256 dim_eff=256 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_3.Core_Controller: 9757 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=2 src_offset=0 dst_offset=0 length=256
+
+Info: Simulator.Tcore_3.dma0: DMA Case: BUF->BUF src_buf=4 dst_buf=2 src_offset=0 dst_offset=0 N(L)=256 | t=9758 ns
+
+Info: Simulator.Tcore_3: [DMA0 COMMIT] dst_buf=2 off=0 len=256 | t=9767 ns
+
+Info: Simulator.Tcore_3.Core_Controller: 9768 ns [controller] VECTOR mode=SiLU(3) dim=256 dim_eff=256 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_1.Core_Controller: 9777 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=0 src_offset=0 dst_offset=0 length=256
+
+Info: Simulator.Tcore_1.dma0: DMA Case: BUF->BUF src_buf=4 dst_buf=0 src_offset=0 dst_offset=0 N(L)=256 | t=9778 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 9783 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=0 src_offset=0 dst_offset=0 length=256
+
+Info: Simulator.Tcore_0.dma0: DMA Case: BUF->BUF src_buf=4 dst_buf=0 src_offset=0 dst_offset=0 N(L)=256 | t=9784 ns
+
+Info: Simulator.Tcore_2.Core_Controller: 9785 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=0 src_offset=0 dst_offset=0 length=256
+
+Info: Simulator.Tcore_2.dma0: DMA Case: BUF->BUF src_buf=4 dst_buf=0 src_offset=0 dst_offset=0 N(L)=256 | t=9786 ns
+
+Info: Simulator.Tcore_1: [DMA0 COMMIT] dst_buf=0 off=0 len=256 | t=9787 ns
+
+Info: Simulator.Tcore_1.Core_Controller: 9789 ns [controller] ARRAY IS [w=net.4.weight] [0] [1] [256] [10] token_pos=1 (odd) row=256 col=10
+
+Info: Simulator.Tcore_1.Array: 9790 ns [Array] IS key=ArrayKey{w="net.4.weight", layer=0, slice=1, head=0} start, latency=30 (K=256, N=10)
+
+Info: Simulator.Tcore_0: [DMA0 COMMIT] dst_buf=0 off=0 len=256 | t=9793 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 9795 ns [controller] ARRAY IS [w=net.4.weight] [0] [0] [256] [10] token_pos=1 (odd) row=256 col=10
+
+Info: Simulator.Tcore_2: [DMA0 COMMIT] dst_buf=0 off=0 len=256 | t=9795 ns
+
+Info: Simulator.Tcore_0.Array: 9796 ns [Array] IS key=ArrayKey{w="net.4.weight", layer=0, slice=0, head=0} start, latency=30 (K=256, N=10)
+
+Info: Simulator.Tcore_2.Core_Controller: 9797 ns [controller] ARRAY IS [w=net.4.weight] [0] [2] [256] [10] token_pos=1 (odd) row=256 col=10
+
+Info: Simulator.Tcore_2.Array: 9798 ns [Array] IS key=ArrayKey{w="net.4.weight", layer=0, slice=2, head=0} start, latency=30 (K=256, N=10)
+
+Info: Simulator.Tcore_3.Core_Controller: 9813 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=0 src_offset=0 dst_offset=0 length=256
+
+Info: Simulator.Tcore_3.dma0: DMA Case: BUF->BUF src_buf=4 dst_buf=0 src_offset=0 dst_offset=0 N(L)=256 | t=9814 ns
+
+Info: Simulator.Tcore_1.Core_Controller: 9822 ns [controller] Router MCAST SEND src_buf=1 src_offset=0 len=10 fanout=1 ->(0,0) dst_buf=3 dst_offset=0
+
+Info: Simulator.Tcore_3: [DMA0 COMMIT] dst_buf=0 off=0 len=256 | t=9823 ns
+
+Info: Simulator.Tcore_3.Core_Controller: 9825 ns [controller] ARRAY IS [w=net.4.weight] [0] [3] [256] [10] token_pos=1 (odd) row=256 col=10
+
+Info: Simulator.Tcore_3.Array: 9826 ns [Array] IS key=ArrayKey{w="net.4.weight", layer=0, slice=3, head=0} start, latency=30 (K=256, N=10)
+
+Info: Simulator.Tcore_1.Core_Controller: 9827 ns [controller] ALL DONE A_busy=0 V_busy=0 dma0_busy=0 dma1_busy=0 Rs_busy=0 Rr_busy=0 dram_busy=0 buf0=0 buf1=0 buf2=0 buf3=0 buf4=0 buf5=0 buf6=0 buf7=0 buf8=0 buf9=0 buf10=0 buf11=0
+
+Info: Simulator.Tcore_1: [STATE] saved: /workspace/SystemC/DRAM_json/Tcore1_state.bin token_pos(next)=2 | t=9827 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 9828 ns [controller] DMA start (ch=0) src_sel=1 dst_sel=2 src_offset=0 dst_offset=0 length=10
+
+Info: Simulator.Tcore_0.dma0: DMA Case: BUF->BUF src_buf=1 dst_buf=2 src_offset=0 dst_offset=0 N(L)=10 | t=9829 ns
+
+Info: Simulator.Tcore_2.Core_Controller: 9830 ns [controller] DMA start (ch=0) src_sel=1 dst_sel=2 src_offset=0 dst_offset=0 length=10
+
+Info: Simulator.Tcore_2.dma0: DMA Case: BUF->BUF src_buf=1 dst_buf=2 src_offset=0 dst_offset=0 N(L)=10 | t=9831 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 9832 ns [controller] Router RECEIVE (may overlap with A/V/DMA)
+
+Info: Simulator.Tcore_2.Core_Controller: 9834 ns [controller] Router RECEIVE (may overlap with A/V/DMA)
+
+Info: Simulator.Tcore_0.Core_Controller: 9834 ns [controller] Router RECV lock buf=3
+
+Info: Simulator.Tcore_0: [DMA0 COMMIT] dst_buf=2 off=0 len=10 | t=9835 ns
+
+Info: Simulator.Tcore_0: [Router RECV COMMIT] dst_buf=3 (full commit) | t=9837 ns
+
+Info: Simulator.Tcore_2: [DMA0 COMMIT] dst_buf=2 off=0 len=10 | t=9837 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 9838 ns [controller] Router RECV unlock buf=3
+
+Info: Simulator.Tcore_0.Core_Controller: 9838 ns [controller] VECTOR mode=ADD(4) dim=10 dim_eff=10 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_0.Core_Controller: 9855 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=2 src_offset=0 dst_offset=0 length=10
+
+Info: Simulator.Tcore_0.dma0: DMA Case: BUF->BUF src_buf=4 dst_buf=2 src_offset=0 dst_offset=0 N(L)=10 | t=9856 ns
+
+Info: Simulator.Tcore_3.Core_Controller: 9858 ns [controller] Router MCAST SEND src_buf=1 src_offset=0 len=10 fanout=1 ->(0,1) dst_buf=3 dst_offset=0
+
+Info: Simulator.Tcore_0.Core_Controller: 9859 ns [controller] Router RECEIVE (may overlap with A/V/DMA)
+
+Info: Simulator.Tcore_0: [DMA0 COMMIT] dst_buf=2 off=0 len=10 | t=9862 ns
+
+Info: Simulator.Tcore_3.Core_Controller: 9863 ns [controller] ALL DONE A_busy=0 V_busy=0 dma0_busy=0 dma1_busy=0 Rs_busy=0 Rr_busy=0 dram_busy=0 buf0=0 buf1=0 buf2=0 buf3=0 buf4=0 buf5=0 buf6=0 buf7=0 buf8=0 buf9=0 buf10=0 buf11=0
+
+Info: Simulator.Tcore_3: [STATE] saved: /workspace/SystemC/DRAM_json/Tcore3_state.bin token_pos(next)=2 | t=9863 ns
+
+Info: Simulator.Tcore_2.Core_Controller: 9865 ns [controller] Router RECV lock buf=3
+
+Info: Simulator.Tcore_2: [Router RECV COMMIT] dst_buf=3 (full commit) | t=9868 ns
+
+Info: Simulator.Tcore_2.Core_Controller: 9869 ns [controller] Router RECV unlock buf=3
+
+Info: Simulator.Tcore_2.Core_Controller: 9869 ns [controller] VECTOR mode=ADD(4) dim=10 dim_eff=10 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_2.Core_Controller: 9886 ns [controller] Router MCAST SEND src_buf=4 src_offset=0 len=10 fanout=1 ->(0,0) dst_buf=3 dst_offset=0
+
+Info: Simulator.Tcore_2.Core_Controller: 9891 ns [controller] ALL DONE A_busy=0 V_busy=0 dma0_busy=0 dma1_busy=0 Rs_busy=0 Rr_busy=0 dram_busy=0 buf0=0 buf1=0 buf2=0 buf3=0 buf4=0 buf5=0 buf6=0 buf7=0 buf8=0 buf9=0 buf10=0 buf11=0
+
+Info: Simulator.Tcore_2: [STATE] saved: /workspace/SystemC/DRAM_json/Tcore2_state.bin token_pos(next)=2 | t=9891 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 9893 ns [controller] Router RECV lock buf=3
+
+Info: Simulator.Tcore_0: [Router RECV COMMIT] dst_buf=3 (full commit) | t=9896 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 9897 ns [controller] Router RECV unlock buf=3
+
+Info: Simulator.Tcore_0.Core_Controller: 9897 ns [controller] VECTOR mode=ADD(4) dim=10 dim_eff=10 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_0.Core_Controller: 9914 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=2 src_offset=0 dst_offset=0 length=10
+
+Info: Simulator.Tcore_0.dma0: DMA Case: BUF->BUF src_buf=4 dst_buf=2 src_offset=0 dst_offset=0 N(L)=10 | t=9915 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 9918 ns [controller] DMA start (ch=1) src_sel=31 dst_sel=3 src_offset=902469577 dst_offset=0 length=10
+
+Info: Simulator.Tcore_0.dma1: DMA Case: MODEL->BUF weight="net.4.bias" layer(key)=0 layer(port)=0 hash(core)=0x35ca97c9 hash(calc)=0x35ca97c9 dst_buf=3 dst_offset=0 N(L)=10 | t=9919 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 9919 ns [controller] MODEL READ weight="net.4.bias" hash=0x35ca97c9 layer=0 -> buf=3 buf_offset=0 slice=0 len=10
+
+Info: Simulator.Tcore_0: [DMA0 COMMIT] dst_buf=2 off=0 len=10 | t=9921 ns
+
+Info: Simulator.Tcore_0: [DMA1 COMMIT] dst_buf=3 off=0 len=10 | t=9925 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 9926 ns [controller] VECTOR mode=ADD(4) dim=10 dim_eff=10 token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_0.Core_Controller: 9943 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=2 src_offset=0 dst_offset=0 length=10
+
+Info: Simulator.Tcore_0.dma0: DMA Case: BUF->BUF src_buf=4 dst_buf=2 src_offset=0 dst_offset=0 N(L)=10 | t=9944 ns
+
+Info: Simulator.Tcore_0: [DMA0 COMMIT] dst_buf=2 off=0 len=10 | t=9950 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 9951 ns [controller] VECTOR mode=SOFTMAX(2) dim=0 dim_eff=10 (forced=10 by MODE=2) token_pos=1 lock={BUF_VEC_IN,BUF_VEC_W,BUF_VEC_OUT}
+
+Info: Simulator.Tcore_0.Core_Controller: 10087 ns [controller] DMA start (ch=0) src_sel=4 dst_sel=26 src_offset=0 dst_offset=1 length=10
+
+Info: Simulator.Tcore_0.dma0: DMA Case: BUF->EXT_BIN which=OUT mode=2 token_pos(1b)=1 byte_off=0 src_buf=4 src_offset=0 N=10 path=/workspace/SystemC/DRAM_json/output_tensor.bin | t=10088 ns
+
+Info: Simulator.Tcore_0: [DMA0 COMMIT] dst_buf=26 off=1 len=10 | t=10094 ns
+
+Info: Simulator.Tcore_0.Core_Controller: 10096 ns [controller] ALL DONE A_busy=0 V_busy=0 dma0_busy=0 dma1_busy=0 Rs_busy=0 Rr_busy=0 dram_busy=0 buf0=0 buf1=0 buf2=0 buf3=0 buf4=0 buf5=0 buf6=0 buf7=0 buf8=0 buf9=0 buf10=0 buf11=0
+
+Info: Simulator.Tcore_0: [STATE] saved: /workspace/SystemC/DRAM_json/Tcore0_state.bin token_pos(next)=2 | t=10096 ns
+
+Info: DoneWatcher: all_done asserted at 10096 ns
+
+Info: BusyMeter_Tcore0: 
+===== Busy UTIL Report (per-core total_cycles) =====
+Total cycles: 10097
+Vector busy:  555 (5.50%)
+Array busy:   9080 (89.93%)
+DMA busy:     248 (2.46%)
+Rtr send:     25 (0.25%)
+Rtr recv:     138 (1.37%)
+DRAM rd busy: 9144 (90.56%)
+DRAM wr busy: 24 (0.24%)
+----------------------------------------------------
+Tcore busy (Vector/Array/DMA/Router): 9999 (99.03%)
+====================================================
+
+
+Info: BusyMeter_Tcore1: 
+===== Busy UTIL Report (per-core total_cycles) =====
+Total cycles: 9829
+Vector busy:  198 (2.01%)
+Array busy:   9080 (92.38%)
+DMA busy:     70 (0.71%)
+Rtr send:     17 (0.17%)
+Rtr recv:     434 (4.42%)
+DRAM rd busy: 9102 (92.60%)
+DRAM wr busy: 0 (0.00%)
+----------------------------------------------------
+Tcore busy (Vector/Array/DMA/Router): 9787 (99.57%)
+====================================================
+
+
+Info: BusyMeter_Tcore2: 
+===== Busy UTIL Report (per-core total_cycles) =====
+Total cycles: 9893
+Vector busy:  303 (3.06%)
+Array busy:   9080 (91.78%)
+DMA busy:     97 (0.98%)
+Rtr send:     17 (0.17%)
+Rtr recv:     371 (3.75%)
+DRAM rd busy: 9102 (92.00%)
+DRAM wr busy: 0 (0.00%)
+----------------------------------------------------
+Tcore busy (Vector/Array/DMA/Router): 9837 (99.43%)
+====================================================
+
+
+Info: BusyMeter_Tcore3: 
+===== Busy UTIL Report (per-core total_cycles) =====
+Total cycles: 9865
+Vector busy:  198 (2.01%)
+Array busy:   9080 (92.04%)
+DMA busy:     70 (0.71%)
+Rtr send:     17 (0.17%)
+Rtr recv:     471 (4.77%)
+DRAM rd busy: 9102 (92.27%)
+DRAM wr busy: 0 (0.00%)
+----------------------------------------------------
+Tcore busy (Vector/Array/DMA/Router): 9824 (99.58%)
+====================================================
+
+
+Info: NocBusyMeter: 
+===== NoC Busy Utilization (up to all_done) =====
+Total cycles: 10097
+NoC busy:     116 (1.15%)
+=================================================
+
+
+Info: /OSCI/SystemC: Simulation stopped by user.
+Info: main: Execution time (wall): 0.251452 s
+Simulated time: 10096 ns (0.000010 s)
+Sim speed: 0.000040 sim_sec / real_sec
+Info: main: Simulation finished.
